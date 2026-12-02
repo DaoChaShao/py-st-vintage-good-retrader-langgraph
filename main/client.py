@@ -6,6 +6,12 @@
 # @File     :   client.py
 # @Desc     :
 
+import sys
+from pathlib import Path
+
+BASE_DIR: Path = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(BASE_DIR))
+
 from frontend import async_configue_page, async_navigate_pages
 
 
