@@ -164,6 +164,7 @@
 
 ### Bug Fixes
 
+- **client:** resolve project root for frontend imports ([e88c456](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/e88c456f08e3691ef7c9e1718ad1e98d5f38722a))
 - **dialogs:** change sale price default value to None ([1d492d6](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/1d492d6a14464e2867146892b51a2135088d36d0))
 - **stats:** update file metadata comment to match renamed file ([7cdbee9](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/7cdbee9ad5880e53af69e6e8aac34abe27f298a3))
 - **account:** initialize IS_IN as boolean instead of None ([462be55](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/462be5531f8b6da4a02ee777774e0ed4ca2072c9))
@@ -217,6 +218,7 @@
 
 ### Docs
 
+- **changelog:** add entries for API and config updates ([c7e2c91](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/c7e2c91d6354273a64792868bd6c367ecb713274))
 - **changelog:** add changelog entries for config and db changes ([614f7aa](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/614f7aa1ce81f76a7edc2e4371efd97654379fdb))
 - **changelog:** add recent entries for config and database changes ([29e5107](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/29e510723ab6b3361716c68ab8be5f9bc7ddea38))
 - **changelog:** update changelog with recent database changes ([c906299](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/c906299d8f6713bd100a23bf95d3f5ba4372c28e))
