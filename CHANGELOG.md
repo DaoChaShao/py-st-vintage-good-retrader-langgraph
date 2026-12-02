@@ -5,6 +5,7 @@
 
 ### Features
 
+- **config:** add render platform config path with fallback ([f64ac69](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/f64ac69eda3eeaa99d261986f7377836f13bb5af))
 - **supabase:** add data migration from SQLite to PostgreSQL ([d091baf](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/d091bafee9f240e18354b192d2a61987f432a1c9))
 - **dependencies:** add PostgreSQL support to database configuration ([729694a](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/729694a768bd7c2c8b452228022199de2fc1ccc3))
 - **backend:** export SQLITE and ExecutionMode types ([a3283ea](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/a3283eaba1b7c5666672fbe13548b5e6bfbed55d))
@@ -214,6 +215,7 @@
 
 ### Docs
 
+- **changelog:** update changelog with recent database changes ([c906299](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/c906299d8f6713bd100a23bf95d3f5ba4372c28e))
 - **changelog:** add recent changes to changelog ([0c93fcf](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/0c93fcf12f635c2708885f7a928c32f46c8c1a4d))
 - **utils:** fix file name annotation in types.py header comment ([5ba1dca](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/5ba1dca4e1d4798e664723a46d9fade106877cac))
 - **changelog:** add recent refactoring and feature entries ([e8b344b](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/e8b344b9fae4c3e95c1f66441e4145aa65c2460c))
