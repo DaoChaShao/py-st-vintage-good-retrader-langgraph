@@ -11,10 +11,13 @@ from sqlalchemy.ext.asyncio import AsyncEngine
 
 from backend import (
     DECLARATION,
+    SQLITE,
     YAML,
     DBType,
+    ExecutionMode,
     InitEngine,
     PostgresSQLConfig,
+    SQLiteConfig,
     load_yaml,
 )
 
@@ -24,31 +27,59 @@ async def create_supabase_tables() -> None:
     print(YAML)
     print(load_yaml(YAML, DBType.POSTGRES))
 
-    yaml = load_yaml(YAML, DBType.POSTGRES)
-    config = PostgresSQLConfig(
-        echo=yaml.echo,
-        user=yaml.user,
-        password=yaml.password,
-        host=yaml.host,
-        port=yaml.port,
-        database=yaml.database,
-        ssl=yaml.ssl,
+    _yaml = load_yaml(YAML, DBType.POSTGRES)
+    _config = PostgresSQLConfig(
+        echo=_yaml.echo,
+        user=_yaml.user,
+        password=_yaml.password,
+        host=_yaml.host,
+        port=_yaml.port,
+        database=_yaml.database,
+        ssl=_yaml.ssl,
     )
 
-    postgres = InitEngine(config)
-    engine = postgres.engine
-    if not isinstance(engine, AsyncEngine):
+    _postgres = InitEngine(_config)
+    _engine = _postgres.engine
+    if not isinstance(_engine, AsyncEngine):
         raise TypeError("Expected an AsyncEngine")
 
     try:
-        async with engine.begin() as connection:
+        async with _engine.begin() as connection:
             await connection.run_sync(DECLARATION.metadata.create_all)
     finally:
-        await postgres.async_dispose()
+        await _postgres.async_dispose()
     print(DECLARATION.metadata.tables.keys())
 
 
-async def migrate_data(
+def init_sqlite_engine() -> InitEngine:
+    """ Initialise SQLite Engine """
+    _yaml = load_yaml(YAML, DBType.SQLITE)
+    _config = SQLiteConfig(
+        path=SQLITE,
+        mode=ExecutionMode.ASYNC,
+        echo=_yaml.echo,
+        database=_yaml.database,
+    )
+    return InitEngine(_config)
+
+
+def init_postgres_engine() -> InitEngine:
+    """ Initialise PostgreSQL Engine """
+    _yaml = load_yaml(YAML, DBType.POSTGRES)
+    _config = PostgresSQLConfig(
+        echo=_yaml.echo,
+        user=_yaml.user,
+        password=_yaml.password,
+        host=_yaml.host,
+        port=_yaml.port,
+        database=_yaml.database,
+        ssl=_yaml.ssl,
+    )
+    return InitEngine(_config)
+
+
+async def migrate_data_from_sqlite_to_postgres(
+        *,
         source: AsyncEngine,
         target: AsyncEngine,
 ) -> None:
