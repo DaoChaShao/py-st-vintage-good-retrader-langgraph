@@ -3,6 +3,85 @@
   <a href="./README.zh-CN.md">🇨🇳 中文</a> | <a href="./README.md">🇬🇧 English</a>
 </p>
 
+**INTRODUCTION**
+---
+
+**Vintage Goods** is a full-stack web application designed to streamline vintage and second-hand goods trading, covering
+inventory management, purchasing, resale, restocking, customer management, and profit tracking.
+
+The application provides a centralised platform for managing the entire trading lifecycle, from product acquisition and
+inventory registration to resale and financial record management. It is particularly designed to support cross-border
+trading involving multiple currencies, exchange rates, and shipping costs.
+
+Built with Python, Streamlit, FastAPI, and SQLAlchemy, the project adopts a decoupled frontend and backend architecture
+with asynchronous database access and RESTful API communication. It supports both local SQLite and cloud-based
+PostgreSQL databases, providing flexibility for local development and cloud deployment.
+
+**FEATURES**
+---
+
+- **Inventory Management** — Manage product records, SKU validation, keyword search, product categorisation, and stock
+  status filtering.
+- **Purchase and Resale Management** — Manage purchasing, resale, and restocking workflows throughout the product
+  lifecycle.
+- **Financial Tracking** — Track acquisition costs, transaction prices, additional expenses, exchange rates, shipping
+  fees, and expected profits.
+- **Customer Management** — Maintain customer information, including names, gender, and geographical locations, to
+  support cross-border trading records.
+- **User Management** — Support user registration, authentication, password hashing, JWT issuance, account management,
+  and role-based page access control.
+- **Database Management** — Support asynchronous CRUD operations, database initialisation, and data migration from
+  SQLite to PostgreSQL.
+- **Performance Optimisation** — Optimise data loading and user interactions through Streamlit Session State and
+  caching.
+- **Data Validation** — Ensure structured API communication through Pydantic models, type constraints, and request and
+  response schemas.
+
+**TECHNICAL ARCHITECTURE**
+---
+
+The project follows a modular, three-tier architecture that separates the presentation, application, and data layers to
+improve maintainability, scalability, and extensibility.
+
+| Layer                         | Technologies                        |
+|-------------------------------|-------------------------------------|
+| Programming Language          | Python 3.12                         |
+| Frontend                      | Streamlit                           |
+| Backend                       | FastAPI, Uvicorn                    |
+| API Communication             | RESTful APIs, HTTPS, Requests       |
+| Data Validation               | Pydantic                            |
+| Database ORM                  | SQLAlchemy                          |
+| Database                      | SQLite, PostgreSQL                  |
+| Asynchronous Database Drivers | aiosqlite, asyncpg                  |
+| Authentication                | JWT, Argon2                         |
+| Configuration Management      | YAML, PyYAML                        |
+| Dependency Management         | uv                                  |
+| Code Quality                  | Ruff                                |
+| Version Control               | Git, GitHub                         |
+| Changelog Management          | Conventional Commits, git-changelog |
+
+**CLOUD DEPLOYMENT**
+---
+
+The application has been deployed using a distributed cloud architecture, with the frontend, backend, and database
+independently hosted on dedicated cloud platforms.
+
+| Component   | Cloud Platform            |
+|-------------|---------------------------|
+| Frontend    | Streamlit Community Cloud |
+| Backend     | Render                    |
+| Database    | Supabase PostgreSQL       |
+| Source Code | GitHub                    |
+
+**DEPLOYMENT DETAILS**
+---
+The deployed frontend communicates with the FastAPI backend through HTTPS-based RESTful APIs, while the backend
+interacts with the PostgreSQL database through an asynchronous SQLAlchemy data access layer.
+
+Database credentials are managed separately from the source code using Render Secret Files. The deployment supports
+remote access, persistent cloud-based data storage, and independent frontend and backend updates from a shared GitHub
+repository.
+
 **PRIVACY NOTICE**
 ---
 
