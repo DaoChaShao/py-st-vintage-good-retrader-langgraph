@@ -9,7 +9,7 @@
 from pathlib import Path
 
 BASE_DIR: Path = Path(__file__).resolve().parents[1]
-# SQLITE: Path = BASE_DIR / "data/sqlite3.db"
+SQLITE: Path = BASE_DIR / "data/sqlite3.db"
 # YAML: Path = BASE_DIR / "data/config.yaml"
 
 RENDER_YAML: Path = Path("/etc/secrets/config.yaml")
