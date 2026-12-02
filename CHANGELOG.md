@@ -218,6 +218,9 @@
 
 ### Docs
 
+- **readme:** add project overview and technical documentation ([be8855b](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/be8855bffa5fae0a9ed3452e21298c4c75d27037))
+- **readme:** add project introduction and technical docs ([1aebc78](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/1aebc78a58a0495ec2cd135961c8080c649fb964))
+- **changelog:** add entries for recent bug fixes and API updates ([494bc54](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/494bc54a641598caa1a1685dd22968967f615738))
 - **changelog:** add entries for API and config updates ([c7e2c91](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/c7e2c91d6354273a64792868bd6c367ecb713274))
 - **changelog:** add changelog entries for config and db changes ([614f7aa](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/614f7aa1ce81f76a7edc2e4371efd97654379fdb))
 - **changelog:** add recent entries for config and database changes ([29e5107](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/29e510723ab6b3361716c68ab8be5f9bc7ddea38))
