@@ -12,7 +12,7 @@ from sqlalchemy import inspect
 from ....base import BASE
 from ....schemas import CRUDResponse, TablesResponse
 from ....types import ResponseStatus
-from ...dependencies import sqlite
+from ...dependencies import db
 
 router = APIRouter()
 
@@ -20,7 +20,7 @@ router = APIRouter()
 @router.delete("/delete/tables", response_model=CRUDResponse)
 async def delete_tables() -> CRUDResponse:
     """ Delete the tables in the database """
-    async with sqlite.engine.begin() as connection:
+    async with db.engine.begin() as connection:
         await connection.run_sync(BASE.metadata.drop_all)
 
     _status = ResponseStatus.SUCCESS
@@ -33,7 +33,7 @@ async def delete_tables() -> CRUDResponse:
 @router.get("/list/tables", response_model=TablesResponse)
 async def list_tables() -> TablesResponse:
     """ List the tables in the database """
-    async with sqlite.engine.connect() as connection:
+    async with db.engine.connect() as connection:
         _tables = await connection.run_sync(lambda conn: inspect(conn).get_table_names())
 
     _status = ResponseStatus.SUCCESS
@@ -47,7 +47,7 @@ async def list_tables() -> TablesResponse:
 @router.post("/initialise/tables", response_model=CRUDResponse)
 async def initialise_tables() -> CRUDResponse:
     """ Initialise the tables in the database """
-    async with sqlite.engine.begin() as connection:
+    async with db.engine.begin() as connection:
         await connection.run_sync(BASE.metadata.create_all)
 
     _status = ResponseStatus.SUCCESS
