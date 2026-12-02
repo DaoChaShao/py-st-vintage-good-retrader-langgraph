@@ -32,7 +32,8 @@ class RequestMethod(StrEnum):
     DELETE = "DELETE"
 
 
-BASE: str = "http://127.0.0.1:8000/api"
+# BASE: str = "http://127.0.0.1:8000/api"
+BASE: str = "https://py-st-vintage-good-retrader-langgraph.onrender.com/api"
 
 
 @unique
