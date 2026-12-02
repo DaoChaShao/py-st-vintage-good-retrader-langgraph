@@ -178,6 +178,7 @@
 
 ### Chore
 
+- **net:** update API base URL to production endpoint ([cef8951](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/cef89511fc49912bc1320592f1b3647d20ed37fd))
 - **changelog:** update changelog with recent entries ([8f26f8a](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/8f26f8aa2a736655458e821b50de04b6ab035e20))
 - **frontend:** remove Streamlit app structure and entry point ([8b566b4](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/8b566b4f1b4452a540fce29919d5283791fa4505))
 - **deps:** add asyncpg and pyyaml dependencies ([edc5cd2](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/edc5cd285aea880f07609ef7414e65eb29c1411e))
@@ -216,6 +217,7 @@
 
 ### Docs
 
+- **changelog:** add changelog entries for config and db changes ([614f7aa](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/614f7aa1ce81f76a7edc2e4371efd97654379fdb))
 - **changelog:** add recent entries for config and database changes ([29e5107](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/29e510723ab6b3361716c68ab8be5f9bc7ddea38))
 - **changelog:** update changelog with recent database changes ([c906299](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/c906299d8f6713bd100a23bf95d3f5ba4372c28e))
 - **changelog:** add recent changes to changelog ([0c93fcf](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/0c93fcf12f635c2708885f7a928c32f46c8c1a4d))
