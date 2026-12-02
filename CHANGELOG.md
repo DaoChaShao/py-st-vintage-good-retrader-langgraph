@@ -1,10 +1,13 @@
 <!-- insertion marker -->
 <a name="0.1.0"></a>
 
-## [0.1.0](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/compare/ac1d2409aef149089b2a89c9480844fcefaf52a3...0.1.0) (2026-11-26)
+## [0.1.0](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/compare/ac1d2409aef149089b2a89c9480844fcefaf52a3...0.1.0) (2026-12-02)
 
 ### Features
 
+- **supabase:** add data migration from SQLite to PostgreSQL ([d091baf](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/d091bafee9f240e18354b192d2a61987f432a1c9))
+- **dependencies:** add PostgreSQL support to database configuration ([729694a](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/729694a768bd7c2c8b452228022199de2fc1ccc3))
+- **backend:** export SQLITE and ExecutionMode types ([a3283ea](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/a3283eaba1b7c5666672fbe13548b5e6bfbed55d))
 - **supabase:** add script to create supabase tables ([907a01b](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/907a01bb137cea721a5b98a162b1123f47408a83))
 - **services:** add Supabase table creation and data migration functions ([9aa9de8](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/9aa9de88749a82f64f730095290711bf3bdda957))
 - **engines:** add PostgreSQL support to database engine ([3d6c456](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/3d6c4564232a378e7a1b5533edcd699eb0ee5bca))
@@ -173,7 +176,7 @@
 
 ### Chore
 
-- **changelog:** update changelog with recent entries ([90d58cf](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/90d58cfdf827d4a8e9e0aaf5ef3ffdba08e4259a))
+- **changelog:** update changelog with recent entries ([8f26f8a](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/8f26f8aa2a736655458e821b50de04b6ab035e20))
 - **frontend:** remove Streamlit app structure and entry point ([8b566b4](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/8b566b4f1b4452a540fce29919d5283791fa4505))
 - **deps:** add asyncpg and pyyaml dependencies ([edc5cd2](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/edc5cd285aea880f07609ef7414e65eb29c1411e))
 - **changelog:** update changelog with user deletion entries ([2aaf094](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/2aaf0948c4e9fe61907e4c3772df7918578fa478))
@@ -256,6 +259,8 @@
 
 ### Code Refactoring
 
+- **services:** extract engine init into dedicated functions ([9c1a3b5](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/9c1a3b5df7b0ac4f2eeaf598c579926cb22482e9))
+- **database:** replace sqlite dependency with generic db ([657dab2](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/657dab2211734e1df380f7f6bb6d884e301416b0))
 - **main:** restructure __init__.py as package module ([9781b12](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/9781b12832d4d3ff53d3f7df758cc75972b4062e))
 - **server:** move server module into main package ([9b402e7](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/9b402e7b658488259041581c4dd768947897a232))
 - **structure:** move client.py to main package and update path ([654ab8a](https://github.com/DaoChaShao/py-st-vintage-good-retrader-langgraph/commit/654ab8a4bd8f17f27abffad5c40fbb41b1a4f767))
